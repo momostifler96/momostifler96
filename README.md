@@ -1,6 +1,6 @@
 ## Hello World, I'm <a href="https://lambirou.github.io/">Mohamed Doumbia</a> ! 👋
 
-Web / Mobile developer, Web designer.
+Web / Mobile developer.
 
 
 <a href="https://www.linkedin.com/in/mohamed-doumbia-6b0585222">
@@ -27,7 +27,7 @@ Here are some ideas to get you started:
 - 💬 Ask me about Angular (and everything else, i'm happy to help ✌️)
 - 📫 How to reach me: LinkedIn, E-Mail
 - 😄 Pronouns: The respect
-- ⚡ Fun fact: I'm a huge fan of Efootball & Tekken 7
+- ⚡ Fun fact: I'm a huge fan of Efootball & Tekken
 
 
 **Languages and Tools:**
@@ -38,7 +38,11 @@ Here are some ideas to get you started:
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/supabase/supabase.png"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/next/next.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png"></code>
+<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nuxt/nuxt.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/dart/dart.png"></code>
 <code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/flutter/flutter.png"></code>
 
